@@ -1,0 +1,291 @@
+{
+  "name": "eu-population-projections",
+  "title": "EU population projections by country to 2100, six scenarios (EUROPOP2023)",
+  "description": "The EU's population peaks at about 453 million in 2026 and falls to about 420 million by 2100 in Eurostat's baseline projection. With no migration it would fall by a third, to under 300 million, and Italy and Spain would lose about half their people. Eurostat's EUROPOP2023 projections of population on 1 January, 2022 to 2100, for the 27 EU countries, Iceland, Norway, Switzerland and the EU and euro area totals, in the baseline and five what-if scenarios (no, lower or higher migration, lower fertility, lower mortality), with people under 15, 15-64 and 65 and over.",
+  "keywords": [
+    "eu population projections",
+    "europop2023",
+    "european population 2100",
+    "population projections by country",
+    "eu population without migration",
+    "ageing population europe",
+    "eurostat population projections"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 (Eurostat reuse policy, Commission Decision 2011/833/EU). Credit: Eurostat, EUROPOP2023.",
+      "path": "https://ec.europa.eu/eurostat/web/main/help/copyright-notice"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Eurostat (2023), Population on 1st January by age, sex and type of projection (proj_23np), EUROPOP2023; baseline released March 2023, sensitivity tests May 2023",
+      "path": "https://ec.europa.eu/eurostat/databrowser/view/proj_23np/default/table"
+    }
+  ],
+  "upkeep": {
+    "mode": "frozen",
+    "snapshot": "2026-12-19"
+  },
+  "status": "enriched",
+  "resources": [
+    {
+      "path": "data/eu27.csv",
+      "name": "eu27",
+      "title": "EU-27 population projections to 2100, six scenarios",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "scenario",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "area_code",
+            "type": "string",
+            "description": "Eurostat area code: ISO 3166-1 alpha-2 except EL for Greece; EU27_2020, EA20 and EA21 for the EU and euro area aggregates."
+          },
+          {
+            "name": "area",
+            "type": "string",
+            "description": "Country or group of countries."
+          },
+          {
+            "name": "scenario",
+            "type": "string",
+            "description": "Baseline, or one of five what-if variants that change a single assumption from 2023: No migration (net migration zero), Lower migration and Higher migration (non-EU immigration a third lower or higher), Lower fertility (fertility rates 20% lower), Lower mortality (about two more years of life expectancy at birth by 2070).",
+            "constraints": {
+              "enum": [
+                "Baseline",
+                "No migration",
+                "Lower migration",
+                "Higher migration",
+                "Lower fertility",
+                "Lower mortality"
+              ]
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year; population on 1 January. 2022 is the observed starting population, the same in every scenario."
+          },
+          {
+            "name": "population",
+            "type": "integer",
+            "description": "Total population on 1 January (persons).",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "age_0_14",
+            "type": "integer",
+            "description": "People aged under 15.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "age_15_64",
+            "type": "integer",
+            "description": "People aged 15 to 64.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "age_65_plus",
+            "type": "integer",
+            "description": "People aged 65 and over.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "share_65_plus",
+            "type": "number",
+            "description": "People aged 65 and over as a percentage of the total population.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/population-projections.csv",
+      "name": "population-projections",
+      "title": "Population projections by country and scenario to 2100",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "area_code",
+          "scenario",
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "area_code",
+            "type": "string",
+            "description": "Eurostat area code: ISO 3166-1 alpha-2 except EL for Greece; EU27_2020, EA20 and EA21 for the EU and euro area aggregates."
+          },
+          {
+            "name": "area",
+            "type": "string",
+            "description": "Country or group of countries."
+          },
+          {
+            "name": "scenario",
+            "type": "string",
+            "description": "Baseline, or one of five what-if variants that change a single assumption from 2023: No migration (net migration zero), Lower migration and Higher migration (non-EU immigration a third lower or higher), Lower fertility (fertility rates 20% lower), Lower mortality (about two more years of life expectancy at birth by 2070).",
+            "constraints": {
+              "enum": [
+                "Baseline",
+                "No migration",
+                "Lower migration",
+                "Higher migration",
+                "Lower fertility",
+                "Lower mortality"
+              ]
+            }
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year; population on 1 January. 2022 is the observed starting population, the same in every scenario."
+          },
+          {
+            "name": "population",
+            "type": "integer",
+            "description": "Total population on 1 January (persons).",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "age_0_14",
+            "type": "integer",
+            "description": "People aged under 15.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "age_15_64",
+            "type": "integer",
+            "description": "People aged 15 to 64.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "age_65_plus",
+            "type": "integer",
+            "description": "People aged 65 and over.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "share_65_plus",
+            "type": "number",
+            "description": "People aged 65 and over as a percentage of the total population.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "eu27-migration",
+      "title": "Without migration, the EU's population would fall by a third by 2100",
+      "description": "Projected EU-27 population on 1 January, in millions: Eurostat's baseline and the no-migration scenario. Both start from the observed population of 2022.",
+      "resources": [
+        "eu27"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 320,
+        "transform": [
+          {
+            "filter": "datum.scenario == 'Baseline' || datum.scenario == 'No migration'"
+          },
+          {
+            "calculate": "toNumber(datum.population) / 1e6",
+            "as": "m"
+          }
+        ],
+        "mark": {
+          "type": "line",
+          "strokeWidth": 2
+        },
+        "encoding": {
+          "x": {
+            "field": "year",
+            "type": "quantitative",
+            "title": null,
+            "axis": {
+              "format": "d"
+            }
+          },
+          "y": {
+            "field": "m",
+            "type": "quantitative",
+            "title": "Population (millions)",
+            "scale": {
+              "domain": [
+                250,
+                500
+              ]
+            }
+          },
+          "color": {
+            "field": "scenario",
+            "type": "nominal",
+            "title": null,
+            "scale": {
+              "domain": [
+                "Baseline",
+                "No migration"
+              ],
+              "range": [
+                "#1d4ed8",
+                "#b45309"
+              ]
+            },
+            "legend": {
+              "orient": "bottom"
+            }
+          },
+          "tooltip": [
+            {
+              "field": "scenario",
+              "title": "Scenario"
+            },
+            {
+              "field": "year",
+              "title": "Year"
+            },
+            {
+              "field": "m",
+              "title": "Population (millions)",
+              "format": ".1f"
+            }
+          ]
+        }
+      }
+    }
+  ]
+}
