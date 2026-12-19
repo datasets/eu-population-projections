@@ -1,7 +1,7 @@
 {
   "name": "eu-population-projections",
   "title": "EU population projections by country to 2100, six scenarios (EUROPOP2023)",
-  "description": "The EU's population peaks at about 453 million in 2026 and falls to about 420 million by 2100 in Eurostat's baseline projection. With no migration it would fall by a third, to under 300 million, and Italy and Spain would lose about half their people. Eurostat's EUROPOP2023 projections of population on 1 January, 2022 to 2100, for the 27 EU countries, Iceland, Norway, Switzerland and the EU and euro area totals, in the baseline and five what-if scenarios (no, lower or higher migration, lower fertility, lower mortality), with people under 15, 15-64 and 65 and over.",
+  "description": "The EU's population peaks at about 453 million in 2026 and falls to about 420 million by 2100 in Eurostat's baseline projection. With zero net migration it would fall by a third, to under 300 million, and Italy and Spain would lose about half their people. Eurostat's EUROPOP2023 projections of population on 1 January, 2022 to 2100, for the 27 EU countries, Iceland, Norway, Switzerland and the EU and euro area totals, in the baseline and five what-if scenarios (zero, lower or higher net migration, lower fertility, lower mortality), with people under 15, 15-64 and 65 and over.",
   "keywords": [
     "eu population projections",
     "europop2023",
@@ -14,7 +14,7 @@
   "licenses": [
     {
       "name": "CC-BY-4.0",
-      "title": "Creative Commons Attribution 4.0 (Eurostat reuse policy, Commission Decision 2011/833/EU). Credit: Eurostat, EUROPOP2023.",
+      "title": "Creative Commons Attribution 4.0 (Eurostat reuse policy, Commission Decision 2011/833/EU). Credit: Eurostat, EUROPOP2023. Data reshaped and relabelled by DataHub; Eurostat is not responsible for these changes.",
       "path": "https://ec.europa.eu/eurostat/web/main/help/copyright-notice"
     }
   ],
@@ -46,7 +46,7 @@
           {
             "name": "area_code",
             "type": "string",
-            "description": "Eurostat area code: ISO 3166-1 alpha-2 except EL for Greece; EU27_2020, EA20 and EA21 for the EU and euro area aggregates."
+            "description": "Eurostat area code: ISO 3166-1 alpha-2 except EL for Greece; EU27_2020 for the EU, EA20 (without Bulgaria) and EA21 (with Bulgaria) for the euro area, each with the same members in every year."
           },
           {
             "name": "area",
@@ -56,7 +56,7 @@
           {
             "name": "scenario",
             "type": "string",
-            "description": "Baseline, or one of five what-if variants that change a single assumption from 2023: No migration (net migration zero), Lower migration and Higher migration (non-EU immigration a third lower or higher), Lower fertility (fertility rates 20% lower), Lower mortality (about two more years of life expectancy at birth by 2070).",
+            "description": "Baseline, or one of five what-if variants that change a single assumption from 2023: No migration (zero net migration), Lower migration and Higher migration (non-EU immigration a third lower or higher), Lower fertility (fertility rates 20% lower), Lower mortality (about two more years of life expectancy at birth by 2070).",
             "constraints": {
               "enum": [
                 "Baseline",
@@ -134,7 +134,7 @@
           {
             "name": "area_code",
             "type": "string",
-            "description": "Eurostat area code: ISO 3166-1 alpha-2 except EL for Greece; EU27_2020, EA20 and EA21 for the EU and euro area aggregates."
+            "description": "Eurostat area code: ISO 3166-1 alpha-2 except EL for Greece; EU27_2020 for the EU, EA20 (without Bulgaria) and EA21 (with Bulgaria) for the euro area, each with the same members in every year."
           },
           {
             "name": "area",
@@ -144,7 +144,7 @@
           {
             "name": "scenario",
             "type": "string",
-            "description": "Baseline, or one of five what-if variants that change a single assumption from 2023: No migration (net migration zero), Lower migration and Higher migration (non-EU immigration a third lower or higher), Lower fertility (fertility rates 20% lower), Lower mortality (about two more years of life expectancy at birth by 2070).",
+            "description": "Baseline, or one of five what-if variants that change a single assumption from 2023: No migration (zero net migration), Lower migration and Higher migration (non-EU immigration a third lower or higher), Lower fertility (fertility rates 20% lower), Lower mortality (about two more years of life expectancy at birth by 2070).",
             "constraints": {
               "enum": [
                 "Baseline",
@@ -209,8 +209,8 @@
   "views": [
     {
       "name": "eu27-migration",
-      "title": "Without migration, the EU's population would fall by a third by 2100",
-      "description": "Projected EU-27 population on 1 January, in millions: Eurostat's baseline and the no-migration scenario. Both start from the observed population of 2022.",
+      "title": "With zero net migration, the EU's population would fall by a third by 2100",
+      "description": "Projected EU-27 population on 1 January, in millions: Eurostat's baseline and the scenario with zero net migration from 2023. Both start from the observed population of 2022.",
       "resources": [
         "eu27"
       ],

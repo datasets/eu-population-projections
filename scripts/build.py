@@ -14,7 +14,7 @@ SCENARIOS = {"BSL": "Baseline", "NMIGR": "No migration", "LMIGR": "Lower migrati
              "HMIGR": "Higher migration", "LFRT": "Lower fertility", "LMRT": "Lower mortality"}
 AGES = {"TOTAL": "population", "Y_LT15": "age_0_14", "Y15-64": "age_15_64", "Y_GE65": "age_65_plus"}
 AREAS = {
-    "EU27_2020": "European Union (27)", "EA21": "Euro area (21, from 2026)", "EA20": "Euro area (20, 2023-2025)",
+    "EU27_2020": "European Union (27)", "EA21": "Euro area (21 countries, with Bulgaria)", "EA20": "Euro area (20 countries, without Bulgaria)",
     "AT": "Austria", "BE": "Belgium", "BG": "Bulgaria", "CY": "Cyprus", "CZ": "Czechia", "DE": "Germany",
     "DK": "Denmark", "EE": "Estonia", "EL": "Greece", "ES": "Spain", "FI": "Finland", "FR": "France",
     "HR": "Croatia", "HU": "Hungary", "IE": "Ireland", "IT": "Italy", "LT": "Lithuania", "LU": "Luxembourg",
