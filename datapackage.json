@@ -1,7 +1,7 @@
 {
   "name": "eu-population-projections",
-  "title": "EU population projections by country to 2100, seven scenarios (EUROPOP2025)",
-  "description": "The EU's population peaks at about 453 million in 2029 and falls to about 400 million by 2100 in Eurostat's latest baseline projection. With no net migration it would fall to about 270 million, and Italy and Spain would lose about half their people. Eurostat's 2025 round of projections (EUROPOP2025): population on 1 January, 2025 to 2100, for the 27 EU countries, Iceland, Norway, Switzerland, the EU and the euro area, in the baseline and six what-if scenarios, with people under 15, 15-64 and 65 and over.",
+  "title": "EU Population Projections by Country to 2100",
+  "description": "With no net migration, the EU's population would fall by two-fifths by 2100, to about 270 million, and Italy and Spain would lose about half their people. In Eurostat's main projection it falls to about 400 million. Seven scenarios by country and age group.",
   "keywords": [
     "eu population projections",
     "europop2025",
@@ -239,7 +239,16 @@
             "type": "quantitative",
             "title": null,
             "axis": {
-              "format": "d"
+              "format": "d",
+              "tickCount": 8,
+              "grid": false
+            },
+            "scale": {
+              "domain": [
+                2025,
+                2100
+              ],
+              "nice": false
             }
           },
           "y": {
@@ -248,7 +257,7 @@
             "title": "Population (millions)",
             "scale": {
               "domain": [
-                250,
+                0,
                 500
               ]
             }
@@ -268,7 +277,7 @@
               ]
             },
             "legend": {
-              "orient": "bottom"
+              "orient": "top"
             }
           },
           "tooltip": [
