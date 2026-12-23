@@ -1,13 +1,13 @@
 {
-  "retrieved": "2026-12-19",
+  "retrieved": "2026-12-23",
   "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
-  "dataset": "proj_23np (EUROPOP2023)",
+  "dataset": "proj_25np (EUROPOP2025)",
   "files": [
     {
-      "name": "proj_23np.csv",
-      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/proj_23np/A.BSL+NMIGR+LMIGR+HMIGR+LFRT+LMRT.T.TOTAL+Y_LT15+Y15-64+Y_GE65.PER./?format=SDMX-CSV&compressed=false",
-      "bytes": 4908641,
-      "sha256": "a622f09ff2868e05d49ab6013edaf408a9362d0d5853fdf912096baeac001f06"
+      "name": "proj_25np.csv",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/proj_25np/A.T.TOTAL+Y_LT15+Y15-64+Y_GE65.BSL+NMIGR+LMIGR+HMIGR+LFRT+LMRT+DCONV.PER./?format=SDMX-CSV&compressed=false",
+      "bytes": 5341896,
+      "sha256": "47acea6135afdaa2d83f7a589884d79ed8bfbecc54fdc6172caa9018a66c5e09"
     }
   ]
 }

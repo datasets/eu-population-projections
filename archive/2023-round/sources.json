@@ -1,0 +1,13 @@
+{
+  "retrieved": "2026-12-19",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "dataset": "proj_23np (EUROPOP2023)",
+  "files": [
+    {
+      "name": "proj_23np.csv",
+      "url": "https://ec.europa.eu/eurostat/api/dissemination/sdmx/2.1/data/proj_23np/A.BSL+NMIGR+LMIGR+HMIGR+LFRT+LMRT.T.TOTAL+Y_LT15+Y15-64+Y_GE65.PER./?format=SDMX-CSV&compressed=false",
+      "bytes": 4908641,
+      "sha256": "a622f09ff2868e05d49ab6013edaf408a9362d0d5853fdf912096baeac001f06"
+    }
+  ]
+}
